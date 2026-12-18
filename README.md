@@ -1,6 +1,6 @@
 # Sales and Trading Jobs
 
-**212 open roles at 64 employers** · updated December 18, 2026
+**216 open roles at 64 employers** · updated December 18, 2026
 
 Sales, trading and markets roles at bank trading floors and broker-dealers, tagged by class year and experience.
 
@@ -12,24 +12,28 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 
 | Firm | Role | Location | Experience / class | Posted |
 |---|---|---|---|---|
+| [Transmarket Group](https://www.bellavego.com/firms/transmarket-group?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Senior Corporate Bonds Trader | Chicago | 4+ yrs | 2026-12-18 |
+| [Transmarket Group](https://www.bellavego.com/firms/transmarket-group?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Senior Mortgage Trader | Chicago | 5+ yrs | 2026-12-18 |
+| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | FX Market Microstructure Quant | Stamford/New York | 5+ yrs | 2026-12-18 |
+| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Senior Content Associate, Fundamental Equities | New York | 3+ yrs | 2026-12-18 |
 | [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Risk Arbitrage Trader, Director | New York New York United States | 8+ yrs | 2026-12-18 |
-| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Fixed Income Division - Associate / Vice President, Interest Rate Strat (New York) | New York | 5+ yrs | 2026-12-18 |
-| [Columbia Threadneedle](https://www.bellavego.com/firms/columbia-threadneedle?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trading Assistant | Minneapolis | 0-2 yrs | 2026-12-18 |
-| [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Markets Analyst - Pricing Analyst, CLO Securities - VP | New York New York United States | 5+ yrs | 2026-12-17 |
-| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | FX Market Microstructure Quant | Stamford/New York | 5+ yrs | 2026-12-17 |
-| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Senior Content Associate, Fundamental Equities | New York | 3+ yrs | 2026-12-17 |
+| [Barclays](https://www.bellavego.com/firms/barclays?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Exotic Rates Trader | New York | 0-2 yrs | 2026-12-17 |
+| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Fixed Income Division - Associate / Vice President, Interest Rate Strat (New York) | New York | 2+ yrs | 2026-12-17 |
+| [Columbia Threadneedle](https://www.bellavego.com/firms/columbia-threadneedle?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trading Assistant | Minneapolis | 0-2 yrs | 2026-12-17 |
 | [Schonfeld](https://www.bellavego.com/firms/schonfeld?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Macro Trader | New York | 0-2 yrs | 2026-12-17 |
 | [Schonfeld](https://www.bellavego.com/firms/schonfeld?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trading Assistant | Miami | 2+ yrs | 2026-12-17 |
 | [DRW](https://www.bellavego.com/firms/drw?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trader | Chicago | 0-2 yrs | 2026-12-17 |
-| [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Central Risk Trader, Equities, Director or Vice President | New York New York United States | 8+ yrs | 2026-12-16 |
-| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Fixed Income Division - Vice President, ETF Modeler (New York) | New York | 5+ yrs | 2026-12-16 |
-| [Fidelity Investments](https://www.bellavego.com/firms/fidelity-investments?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Fixed Income Quantitative Analyst | Merrimack | 0-2 yrs | 2026-12-16 |
+| [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Markets Analyst - Pricing Analyst, CLO Securities - VP | New York New York United States | 5+ yrs | 2026-12-17 |
 | [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Institutional Trader | Chicago | 2+ yrs | 2026-12-16 |
 | Man Group | Equity/Derivatives Trader | Boston | 3+ yrs | 2026-12-16 |
 | [DRW](https://www.bellavego.com/firms/drw?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trading Analyst Intern | Chicago | Intern | 2026-12-16 |
 | [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Global Banking & Markets- New York- Associate, Sales Trading- 10298177 | New York | 2+ yrs | 2026-12-16 |
+| [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Central Risk Trader, Equities, Director or Vice President | New York New York United States | 8+ yrs | 2026-12-16 |
+| [Fidelity Investments](https://www.bellavego.com/firms/fidelity-investments?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Fixed Income Quantitative Analyst | Merrimack | 0-2 yrs | 2026-12-16 |
 | [Dodge and Cox](https://www.bellavego.com/firms/dodge-and-cox?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | International Quantitative Equity Trader - Asia and Europe Markets | San Francisco Office | 0-2 yrs | 2026-12-16 |
 | [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group/2027-summer?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Research Sales Internship: Summer 2027 | New York | 2027 Summer Intern | 2026-12-16 |
+| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Fixed Income Division - Vice President, ETF Modeler (New York) | New York | 3+ yrs | 2026-12-15 |
+| [CIBC](https://www.bellavego.com/firms/cibc?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Director, Global Markets, Commodities Trading | New York | 3+ yrs | 2026-12-15 |
 | [Jane Street](https://www.bellavego.com/firms/jane-street?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trader | New York | 0-2 yrs | 2026-12-15 |
 | [IMC Trading](https://www.bellavego.com/firms/imc-trading/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | 2027 IMC PhD Fellowship | Amsterdam +more | 2027 FT Grad | 2026-12-15 |
 | [IMC Trading](https://www.bellavego.com/firms/imc-trading/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | 2027 Launchpad Quant Trading Program | Chicago | 2027 FT Grad | 2026-12-15 |
@@ -64,21 +68,21 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [D. E. Shaw](https://www.bellavego.com/firms/d-e-shaw?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trader/Analyst | New York | 0-2 yrs | 2026-12-13 |
 | [D. E. Shaw](https://www.bellavego.com/firms/d-e-shaw?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Sector Specialist, Fundamental Equities (Denver) | Denver | 0-2 yrs | 2026-12-13 |
 | [Two Sigma](https://www.bellavego.com/firms/two-sigma?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trader - Full-Time Campus Hire | New York | New Grad | 2026-12-13 |
-| [Wells Fargo](https://www.bellavego.com/firms/wells-fargo?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Vice President, U.S. Equity Strategist | NEW YORK | 5+ yrs | 2026-12-12 |
-| [Wells Fargo](https://www.bellavego.com/firms/wells-fargo?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Executive Director, QIS Structuring | NEW YORK | 8+ yrs | 2026-12-12 |
+| [Wells Fargo](https://www.bellavego.com/firms/wells-fargo?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Vice President, U.S. Equity Strategist | NEW YORK | 5+ yrs | 2026-12-11 |
+| [Wells Fargo](https://www.bellavego.com/firms/wells-fargo?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Executive Director, QIS Structuring | NEW YORK | 8+ yrs | 2026-12-11 |
 | [Wolfe Research](https://www.bellavego.com/firms/wolfe-research?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Equity Sales Assistant | New York City | 0-2 yrs | 2026-12-11 |
 | [Roth Capital](https://www.bellavego.com/firms/roth-capital?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Derivatives Sales Trader | New York City | 0-2 yrs | 2026-12-11 |
 | [Roth Capital](https://www.bellavego.com/firms/roth-capital?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Institutional Equity Sales | New York City | 0-2 yrs | 2026-12-11 |
 | [Roth Capital](https://www.bellavego.com/firms/roth-capital?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Sales Trader | New York City | 0-2 yrs | 2026-12-11 |
 | [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trader | Chicago | 5+ yrs | 2026-12-11 |
-| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | GM-Global Markets | Mumbai | 2+ yrs | 2026-12-11 |
-| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Analyst/Associate, Fixed Income Strategy & Solutions Group | Philadelphia | 1+ yr | 2026-12-11 |
-| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | GM-Global Markets | Mumbai | 0-2 yrs | 2026-12-11 |
-| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | GM-Global Markets | Mumbai | 1+ yr | 2026-12-11 |
-| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Structuring | Mumbai | 0-2 yrs | 2026-12-11 |
-| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Structuring | Mumbai | 0-2 yrs | 2026-12-11 |
 | [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | CLO Structuring Analyst/Associate | New York | 1+ yr | 2026-12-11 |
+| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Structuring | Mumbai | 0-2 yrs | 2026-12-11 |
+| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Structuring | Mumbai | 0-2 yrs | 2026-12-11 |
+| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Analyst/Associate, Fixed Income Strategy & Solutions Group | Philadelphia | 1+ yr | 2026-12-11 |
 | [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | GM-Global Markets | Mumbai | None required | 2026-12-11 |
+| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | GM-Global Markets | Mumbai | 0-2 yrs | 2026-12-11 |
+| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | GM-Global Markets | Mumbai | 2+ yrs | 2026-12-11 |
+| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | GM-Global Markets | Mumbai | 1+ yr | 2026-12-11 |
 | [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Associate Director, Equity Sales; Global Banking & Markets; New York, New York | New York City | 7+ yrs | 2026-12-11 |
 | [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Associate, Commodity/FX Derivatives Quant - New York, NY | New York City | 1+ yr | 2026-12-11 |
 | [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Director, Note Sales and Structuring | New York City | 10+ yrs | 2026-12-11 |
@@ -92,21 +96,20 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Global Banking & Markets, Fundamental Strategies Group (Distressed / Loans - Desk Analyst  | New York | 5+ yrs | 2026-12-11 |
 | [Jane Street](https://www.bellavego.com/firms/jane-street?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | FTR Trader | New York | 2+ yrs | 2026-12-11 |
 | [Jane Street](https://www.bellavego.com/firms/jane-street?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trader | New York | 0-2 yrs | 2026-12-11 |
-| [Jane Street](https://www.bellavego.com/firms/jane-street?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trader - Summer Intern | New York | Intern | 2026-12-11 |
 | [Jane Street](https://www.bellavego.com/firms/jane-street?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trader - New Grad | New York | New Grad | 2026-12-11 |
+| [Jane Street](https://www.bellavego.com/firms/jane-street?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trader - Summer Intern | New York | Intern | 2026-12-11 |
 | [PIMCO](https://www.bellavego.com/firms/pimco?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Associate, Short Term Trader | Newport Beach | 2+ yrs | 2026-12-11 |
 | [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Research [Multiple Positions Available] | New York | 0-2 yrs | 2026-12-11 |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Senior Credit Trader, Principal, Liquid Credit | New York | 8+ yrs | 2026-12-11 |
 | [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Blackstone Multi-Asset Investing (BXMA): Total Portfolio Management, Trading Assistant | New York | 0-2 yrs | 2026-12-10 |
-| [Wells Fargo](https://www.bellavego.com/firms/wells-fargo?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Vice President, QIS Structuring | NEW YORK | 5+ yrs | 2026-12-10 |
 | [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Institutional Cash Equity Sales Trader | New York | 5+ yrs | 2026-12-10 |
 | [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Positional Credit Trader | New York | 3+ yrs | 2026-12-10 |
 | [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trader/Researcher - Systematic Options Trading | Chicago | 3+ yrs | 2026-12-10 |
 | [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | US Options Sales Trader | New York | 5+ yrs | 2026-12-10 |
-| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trader | Mumbai | 0-2 yrs | 2026-12-10 |
+| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | CMBS Trader - Associate/VP | New York | 5+ yrs | 2026-12-10 |
 | [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | LSET Trader | New York | 0-2 yrs | 2026-12-10 |
 | [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trader | Mumbai | 0-2 yrs | 2026-12-10 |
-| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | CMBS Trader - Associate/VP | New York | 5+ yrs | 2026-12-10 |
+| [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trader | Mumbai | 0-2 yrs | 2026-12-10 |
 | [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Associate, Equity Derivatives Options Trader | New York City | 2+ yrs | 2026-12-10 |
 | [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Associate Director, US Equity Sales (US Long Only clients) | New York City | 7+ yrs | 2026-12-10 |
 | [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Asset & Wealth Management, Portfolio Management, FX Trading Analyst, New York | New York | 0-2 yrs | 2026-12-10 |
@@ -114,8 +117,9 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Bank of America](https://www.bellavego.com/firms/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Associate: Global Research, Commodity Analyst | New York | 2+ yrs | 2026-12-10 |
 | [Fidelity Investments](https://www.bellavego.com/firms/fidelity-investments?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trader - PSG | 200 Seaport Blvd | 0-2 yrs | 2026-12-10 |
 | [Wells Fargo](https://www.bellavego.com/firms/wells-fargo?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Senior Business Accountability Specialist - Fixed Income Trading and Syndicate Distributio | SAINT LOUIS | 4+ yrs | 2026-12-10 |
-| Geode Capital | Trader | Boston | 5+ yrs | 2026-12-09 |
+| [Wells Fargo](https://www.bellavego.com/firms/wells-fargo?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Vice President, QIS Structuring | NEW YORK | 5+ yrs | 2026-12-09 |
 | [MUFG](https://www.bellavego.com/firms/mufg/2028-summer?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | 2028 Corporate, Investment Banking and Markets (CIB&M) Summer Analyst Program - Global Mar | New York | 2028 Summer Intern | 2026-12-09 |
+| Geode Capital | Trader | Boston | 5+ yrs | 2026-12-09 |
 | [MUFG](https://www.bellavego.com/firms/mufg/2028-summer?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | 2028 Corporate, Investment Banking and Markets (CIB&M) Summer Analyst Program - Global Mar | New York | 2028 Summer Intern | 2026-12-09 |
 | [CIBC](https://www.bellavego.com/firms/cibc/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | 2027 Analyst I, Global Markets | New York | 2027 FT Grad | 2026-12-09 |
 | [CIBC](https://www.bellavego.com/firms/cibc/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | 2027 Analyst I, Global Markets | New York | 2027 FT Grad | 2026-12-09 |
@@ -137,21 +141,21 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | Third Bridge | VP, Manager - US Equities | New York | 2+ yrs | 2026-12-04 |
 | [Gelber Group](https://www.bellavego.com/firms/gelber-group?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Infrastructure Internship (Part-Time School Year / 2027 Graduation) | Chicago | 2027 Summer Intern | 2026-12-04 |
 | [PNC](https://www.bellavego.com/firms/pnc?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Capital Markets Managing Director I- Sales (IC) (F) | 437 Madison (NY425) +more | 10+ yrs | 2026-12-04 |
-| [PGIM](https://www.bellavego.com/firms/pgim?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | PGIM Quantitative Solutions, Trader | Newark | 0-2 yrs | 2026-12-03 |
 | [Fidelity Investments](https://www.bellavego.com/firms/fidelity-investments?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Active Trader Services - Durham, NC | 100 New Millennium Way | 0-2 yrs | 2026-12-03 |
 | [Vanguard](https://www.bellavego.com/firms/vanguard?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Senior Investment Grade Credit Trader | Malvern +more | 5+ yrs | 2026-12-03 |
 | [KeyBanc Capital Markets](https://www.bellavego.com/firms/keybanc-capital-markets?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Analyst Trader, Structured Products | New York | 0-2 yrs | 2026-12-03 |
 | [Vanguard](https://www.bellavego.com/firms/vanguard?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Senior Emerging Markets Trader | Malvern +more | 5+ yrs | 2026-12-03 |
 | [CIBC](https://www.bellavego.com/firms/cibc?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Director, Legal Commodities | New York | 5+ yrs | 2026-12-03 |
-| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Fixed Income Division - Associate, ETF Desk Quantitative Strategist (New York) | New York | 2+ yrs | 2026-12-02 |
 | [Prudential Financial](https://www.bellavego.com/firms/prudential-financial?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | PGIM Quantitative Solutions, Trader | Newark | 0-2 yrs | 2026-12-02 |
+| [PGIM](https://www.bellavego.com/firms/pgim?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | PGIM Quantitative Solutions, Trader | Newark | 0-2 yrs | 2026-12-02 |
+| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Fixed Income Division - Associate, ETF Desk Quantitative Strategist (New York) | New York | 3+ yrs | 2026-12-02 |
 | [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trading & Research - Strategic Indices - Vice President | New York | 5+ yrs | 2026-12-02 |
+| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Fixed Income Division - Vice President, SPG Modeling Strategist (New York) | New York | 5+ yrs | 2026-12-01 |
 | Guidepoint | Sr. Public Equities Analyst - Industrials Sector | New York | 3+ yrs | 2026-12-01 |
 | [Jefferies](https://www.bellavego.com/firms/jefferies/2028-summer?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | 2028 Fixed Income Sales & Trading Summer Analyst - New York | New York | 2028 Summer Intern | 2026-12-01 |
 | [Jefferies](https://www.bellavego.com/firms/jefferies/2028-summer?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | 2028 Equity Sales & Trading Summer Analyst - New York | New York | 2028 Summer Intern | 2026-12-01 |
 | [Jefferies](https://www.bellavego.com/firms/jefferies/2028-summer?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | 2028 Equity Sales & Trading Quantitative Summer Analyst - New York | New York | 2028 Summer Intern | 2026-12-01 |
 | [MUFG](https://www.bellavego.com/firms/mufg?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | High Yield Trader | New York | 0-2 yrs | 2026-12-01 |
-| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Fixed Income Division - Vice President, SPG Modeling Strategist (New York) | New York | 5+ yrs | 2026-12-01 |
 | [Fidelity Investments](https://www.bellavego.com/firms/fidelity-investments?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Team Leader, Active Trader | Greenwood Village | 0-2 yrs | 2026-12-01 |
 | [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Fixed Income Division - Vice President, SPG Trading Desk Strat (New York) | New York | 5+ yrs | 2026-12-01 |
 | [Deutsche Bank](https://www.bellavego.com/firms/deutsche-bank?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Flow FX LATAM | New York | 0-2 yrs | 2026-12-01 |
@@ -166,20 +170,20 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Global Markets Summer Analyst 2028 Internship - New York | New York | 2028 Summer Intern | 2026-11-30 |
 | [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trader, AVP | New York New York United States | 2+ yrs | 2026-11-27 |
 | Flow Traders | Talent Pool: Graduate Quantitative Trader | New York | 0-2 yrs | 2026-11-26 |
+| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Overnight Non-Dollar Fixed Income Sales & Trading Associate/Vice President | Sandy +more | 1+ yr | 2026-11-25 |
+| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Overnight Non-Dollar Fixed Income Sales & Trading Associate/Vice President | Sandy +more | 1+ yr | 2026-11-25 |
 | [BlackRock](https://www.bellavego.com/firms/blackrock?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Associate, Credit Trader - | San Francisco | None required | 2026-11-25 |
 | [Franklin Templeton](https://www.bellavego.com/firms/franklin-templeton?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Portfolio & Trading Analyst (Fixed Income) | Boston | 0-2 yrs | 2026-11-25 |
 | [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Overnight Non-Dollar Fixed Income Sales & Trading Analyst/Associate | Sandy +more | 1+ yr | 2026-11-25 |
-| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Overnight Non-Dollar Fixed Income Sales & Trading Associate/Vice President | Sandy +more | 1+ yr | 2026-11-25 |
-| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Overnight Non-Dollar Fixed Income Sales & Trading Associate/Vice President | Sandy +more | 1+ yr | 2026-11-25 |
 | [TD Securities](https://www.bellavego.com/firms/td-securities?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Associate, Global Markets Credit - Commodities | New York | 2+ yrs | 2026-11-25 |
 | [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Overnight Non-Dollar Fixed Income Sales & Trading Analyst/Associate | Sandy +more | 1+ yr | 2026-11-25 |
 | [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Fixed Income Division - Vice President, Digital Assets Strategy (New York) | New York | 5+ yrs | 2026-11-24 |
 | [Deutsche Bank](https://www.bellavego.com/firms/deutsche-bank?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Energy Trading - US Gas Trader | New York | 0-2 yrs | 2026-11-24 |
 | [PNC](https://www.bellavego.com/firms/pnc?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Financial Institutions Group - Capital Markets Sr Associate-Sales (F) | PNC Dallas (TX135) | 3+ yrs | 2026-11-24 |
+| [T. Rowe Price](https://www.bellavego.com/firms/t-rowe-price?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Equity Trader - TRPIM | Baltimore | 0-2 yrs | 2026-11-23 |
 | [DRW](https://www.bellavego.com/firms/drw?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trader - Futures | Chicago | 7+ yrs | 2026-11-23 |
 | [DRW](https://www.bellavego.com/firms/drw?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | US Equity Index Options Trader | Chicago | 0-2 yrs | 2026-11-23 |
 | [DRW](https://www.bellavego.com/firms/drw?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | US Trading Analyst | Houston | None required | 2026-11-23 |
-| [T. Rowe Price](https://www.bellavego.com/firms/t-rowe-price?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Equity Trader - TRPIM | Baltimore | 0-2 yrs | 2026-11-23 |
 | [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Sports Trader | Bala Cynwyd (Greater Philadelphia) | 0-2 yrs | 2026-11-23 |
 | [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trading & Research - Algorithmic Execution - Analyst | New York | 0-2 yrs | 2026-11-23 |
 | [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trading & Research - Sales Derivative Quant - Vice President | New York | 5+ yrs | 2026-11-23 |
