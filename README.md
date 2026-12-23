@@ -1,6 +1,6 @@
 # Sales and Trading Jobs
 
-**225 open roles at 79 employers** · updated December 22, 2026
+**225 open roles at 79 employers** · updated December 23, 2026
 
 Sales, trading and markets roles at bank trading floors and broker-dealers, tagged by class year and experience.
 
