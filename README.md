@@ -1,6 +1,6 @@
 # Sales and Trading Jobs
 
-**223 open roles at 83 employers** · updated December 23, 2026
+**223 open roles at 83 employers** · updated December 24, 2026
 
 Sales, trading and markets roles at bank trading floors and broker-dealers, tagged by class year and experience.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Goldman Sachs (13), Morgan Stanley (11), IMC Trading (11), Citigroup (9), Susquehanna International Group (8), Jane Street (8), Akuna Capital (7), Gelber Group (7)
 
-**28 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs).
+**14 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs).
 
 **Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -44,20 +44,20 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Fixed Income & Derivatives Document Negotiator, Vice President | Charlotte | 5+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
 | *Members only* | Fixed Income Division - AN - US Rates Financing Trading (New York) | New York | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
 | *Members only* | Quantitative Manager- Wholesale Credit Solutions | Charlotte | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Quantitative Trading Analyst | Boston | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Trader - Equities | Chicago +more | 1+ yr | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Trader - Equity Options | Chicago +more | 1+ yr | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Trader - ETFs | Chicago +more | 1+ yr | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Trader - Index Options | Chicago +more | 1+ yr | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Experienced Options Trader | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Floor Trader- SOFR | Chicago | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Floor Trader- SPX | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Institutional Trader | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Quantitative Trader/Researcher - Systematic Options Trading | Chicago | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Trader - Index Rolls and Rates | Chicago | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Credit Solutions Associate | Halifax | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Trading Assistant Investment Management Assistant (IMA), Trading Solutions Group | Charlotte | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
-| *Members only* | Retail Fixed Income Trader | SAINT LOUIS | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| [Wellington Management](https://www.bellavego.com/firms/wellington-management?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trading Analyst | Boston | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/wellington-management-quantitative-trading-analyst-5cf1305?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| [IMC Trading](https://www.bellavego.com/firms/imc-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trader - Equities | Chicago +more | 1+ yr | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/imc-trading-trader-equities-1ae5dd8?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| [IMC Trading](https://www.bellavego.com/firms/imc-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trader - Equity Options | Chicago +more | 1+ yr | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/imc-trading-trader-equity-options-d5d08e1?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| [IMC Trading](https://www.bellavego.com/firms/imc-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trader - ETFs | Chicago +more | 1+ yr | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/imc-trading-trader-etfs-5c89ab4?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| [IMC Trading](https://www.bellavego.com/firms/imc-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Trader - Index Options | Chicago +more | 1+ yr | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/imc-trading-trader-index-options-b7eb1a0?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| [Akuna Capital](https://www.bellavego.com/firms/akuna-capital?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Experienced Options Trader | Chicago | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/akuna-capital-experienced-options-trader-f7059aa?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| [Akuna Capital](https://www.bellavego.com/firms/akuna-capital?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Floor Trader- SOFR | Chicago | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/akuna-capital-floor-trader-sofr-46b89e0?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| [Akuna Capital](https://www.bellavego.com/firms/akuna-capital?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Floor Trader- SPX | Chicago | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/akuna-capital-floor-trader-spx-ddfc38e?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Institutional Trader | Chicago | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/optiver-institutional-trader-debaaf4?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Quantitative Trader/Researcher - Systematic Options Trading | Chicago | 3+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/optiver-quantitative-trader-researcher-systematic-options-trading-ef9a7ed?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| Maven Securities | Trader - Index Rolls and Rates | Chicago | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/maven-securities-trader-index-rolls-and-rates-716ff9e?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Credit Solutions Associate | Halifax | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/scotiabank-credit-solutions-associate-317e367?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| Barings | Trading Assistant Investment Management Assistant (IMA), Trading Solutions Group | Charlotte | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/barings-trading-assistant-investment-management-assistant-ima-trading-solution-d4759f0?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
+| [Wells Fargo](https://www.bellavego.com/firms/wells-fargo?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Retail Fixed Income Trader | SAINT LOUIS | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/wells-fargo-retail-fixed-income-trader-a495084?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
 | [Invesco](https://www.bellavego.com/firms/invesco?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | *Director, Strategy & Execution, Fundamental Equities | New York | 8+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/invesco-director-strategy-execution-fundamental-equities-fe2a644?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
 | [Transmarket Group](https://www.bellavego.com/firms/transmarket-group?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Senior Corporate Bonds Trader | Chicago | 4+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/transmarket-group-senior-corporate-bonds-trader-84864b7?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
 | [Transmarket Group](https://www.bellavego.com/firms/transmarket-group?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) | Senior Mortgage Trader | Chicago | 5+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/transmarket-group-senior-mortgage-trader-5835d11?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs) |
@@ -256,7 +256,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
