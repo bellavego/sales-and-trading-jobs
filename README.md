@@ -2,7 +2,7 @@
 
 Sales, trading and markets roles at bank trading floors and broker-dealers, tagged by class year and experience.
 
-**218 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/sales-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-search).
+**218 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/sales-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-search).
 
 Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (63)](#first-jobs-0-2-years-63) · [Internships and summer programs (45)](#internships-and-summer-programs-45) · [2-5 years (98)](#2-5-years-98) · [6+ years and senior titles (12)](#6-years-and-senior-titles-12)
 
