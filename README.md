@@ -1,5 +1,7 @@
 # Sales and Trading Jobs
 
+**[Which sales and trading jobs need no experience?](https://www.bellavego.com/answers/sales-and-trading-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.answer)** As of December 29, 2026, BellAveGo lists 120 sales and trading roles we read as entry-level at 56 employers.
+
 Sales, trading and markets roles at bank trading floors and broker-dealers, tagged by class year and experience.
 
 **217 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/sales-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-search).
