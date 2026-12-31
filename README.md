@@ -28,7 +28,7 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (63
 
 **A free account opens 7 newer jobs now** (first jobs, 0-2 years: 1; 2-5 years: 6), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/sales-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-new) or [the titles below](#new-in-the-last-3-days-7). Sign in with Google, no card.
 
-**Closest lists:** [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Quant Jobs, Trading Jobs and Hedge Fund Jobs](https://github.com/bellavego/quant-trading-hedge-fund-jobs) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships)
+**Closest lists:** [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Quant Jobs, Trading Jobs and Hedge Fund Jobs](https://github.com/bellavego/quant-trading-hedge-fund-jobs) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships)
 
 **232 open postings from 91 employers on our board** (223 different jobs; some are posted once per office).
 
