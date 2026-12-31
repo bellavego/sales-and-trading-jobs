@@ -1,39 +1,37 @@
 # Sales and Trading Jobs
 
-**[Which sales and trading jobs need no experience?](https://www.bellavego.com/answers/sales-and-trading-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.answer)** As of December 31, 2026, BellAveGo lists 116 sales and trading roles we read as entry-level at 56 employers.
-
 Sales, trading and markets roles at bank trading floors and broker-dealers, tagged by class year and experience.
 
-**211 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/sales-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-search).
+**211 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/finance/sales-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (62)](#first-jobs-0-2-years-62) · [Internships and summer programs (41)](#internships-and-summer-programs-41) · [2-5 years (95)](#2-5-years-95) · [6+ years and senior titles (13)](#6-years-and-senior-titles-13) · [New in the last 3 days (4)](#new-in-the-last-3-days-4)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 4 newest roles here now ([titles](#new-in-the-last-3-days-4)).
 
 **Closing in the next 7 days (3 jobs)**
 
-- **Dec 31** · [2028 Capital Markets, Global Markets Sales & Trading Summer Analyst](https://www.bellavego.com/jobs/rbc-capital-markets-2028-capital-markets-global-markets-sales-trading-summer-analyst-f127312?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-closing) · RBC Capital Markets · New York, NY
-- **Jan 3** · [Global Markets Summer Analyst 2028 Internship - New York](https://www.bellavego.com/jobs/bmo-capital-markets-global-markets-summer-analyst-2028-internship-new-york-21f21ce?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-closing) · BMO Capital Markets · New York, NY
-- **Jan 3** · [Commodities Trading Summer Analyst Internship Program (Summer 2028 Internship)](https://www.bellavego.com/jobs/castleton-commodities-commodities-trading-summer-analyst-internship-program-summer-2028-inte-852dd3c?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-closing) · Castleton Commodities · Stamford, CT +1
+- **Dec 31** · [2028 Capital Markets, Global Markets Sales & Trading Summer Analyst](https://www.bellavego.com/jobs/rbc-capital-markets-2028-capital-markets-global-markets-sales-trading-summer-analyst-f127312?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-closing) · RBC Capital Markets · New York, NY · Summer 2028 · $110K yearly rate
+- **Jan 3** · [Global Markets Summer Analyst 2028 Internship - New York](https://www.bellavego.com/jobs/bmo-capital-markets-global-markets-summer-analyst-2028-internship-new-york-21f21ce?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-closing) · BMO Capital Markets · New York, NY · Summer 2028 · $110K yearly rate
+- **Jan 3** · [Commodities Trading Summer Analyst Internship Program (Summer 2028 Internship)](https://www.bellavego.com/jobs/castleton-commodities-commodities-trading-summer-analyst-internship-program-summer-2028-inte-852dd3c?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-closing) · Castleton Commodities · Stamford, CT +1 · Summer 2028
 - [More closing dates](#more-closing-dates)
 
-**Newest free jobs**
+Jump to: [First jobs, 0-2 years (62)](#first-jobs-0-2-years-62) · [Internships and summer programs (41)](#internships-and-summer-programs-41) · [2-5 years (95)](#2-5-years-95) · [6+ years and senior titles (13)](#6-years-and-senior-titles-13) · [New in the last 3 days (4)](#new-in-the-last-3-days-4)
 
-- [Graduate Floor Trader 2027](https://www.bellavego.com/jobs/maven-securities-graduate-floor-trader-2027-acc08e9?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-free) · Maven Securities · Chicago, IL · posted Dec 23
-- [NA Power & Gas Research Internship](https://www.bellavego.com/jobs/engelhart-na-power-gas-research-internship-c40f4f5?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-free) · Engelhart · Houston, TX · posted Dec 23
-- [Institutional Equity Sales Assistant](https://www.bellavego.com/jobs/keybanc-capital-markets-institutional-equity-sales-assistant-b5bf162?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-free) · KeyBanc Capital Markets · Portland, OR · posted Dec 22
-- [Commodity Options Trader](https://www.bellavego.com/jobs/edgehog-trading-commodity-options-trader-7b527c4?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-free) · Edgehog Trading · Chicago, IL · posted Dec 22
-- [Institutional Sales - Hedge Funds & Mutual Funds](https://www.bellavego.com/jobs/cleveland-research-institutional-sales-hedge-funds-mutual-funds-d163538?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-free) · Cleveland Research · Cleveland, OH · posted Dec 22
+**Recent free jobs**
 
-**A free account opens 4 newer jobs now** (first jobs, 0-2 years: 1; 2-5 years: 3), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/sales-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-new) or [the titles below](#new-in-the-last-3-days-4). Sign in with Google, no card.
+- [Quantitative Analyst - Cash Equities Electronic Execution VP](https://www.bellavego.com/jobs/citigroup-quantitative-analyst-cash-equities-electronic-execution-vp-3355135?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-free) · Citigroup · New York, NY · 5+ yrs · $520K a year · posted Dec 28
+- [Senior Associate, Structuring](https://www.bellavego.com/jobs/national-life-group-senior-associate-structuring-c8446a9?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-free) · National Life Group · Addison, TX +2 · 3+ yrs · $165K-$242K a year · posted Dec 24
+- [Graduate Floor Trader 2027](https://www.bellavego.com/jobs/maven-securities-graduate-floor-trader-2027-acc08e9?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-free) · Maven Securities · Chicago, IL · Class of 2027 · $150K-$190K a year · posted Dec 23
+- [NA Power & Gas Research Internship](https://www.bellavego.com/jobs/engelhart-na-power-gas-research-internship-c40f4f5?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-free) · Engelhart · Houston, TX · Internship · posted Dec 23
+- [Institutional Equity Sales Assistant](https://www.bellavego.com/jobs/keybanc-capital-markets-institutional-equity-sales-assistant-b5bf162?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-free) · KeyBanc Capital Markets · Portland, OR · 0-2 yrs (est.) · posted Dec 22
 
 **Closest lists:** [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Quant Jobs, Trading Jobs and Hedge Fund Jobs](https://github.com/bellavego/quant-trading-hedge-fund-jobs) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships)
+
+**[Which sales and trading jobs need no experience?](https://www.bellavego.com/answers/sales-and-trading-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.answer)** As of December 31, 2026, BellAveGo lists 116 sales and trading roles we read as entry-level at 56 employers.
 
 **224 open postings from 90 employers on our board** (215 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Citigroup (12), IMC Trading (11), Goldman Sachs (8), Morgan Stanley (8), Akuna Capital (6), Barclays (6). 107 postings state pay and 6 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/sales-and-trading-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/sales-and-trading-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -318,4 +316,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/sales-and-trading-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/sales-and-trading-jobs/issues/new).
