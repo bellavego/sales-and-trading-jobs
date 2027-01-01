@@ -309,10 +309,10 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [Boston Finance Jobs](../../../boston-finance-jobs)
 - [Asset Management and Private Markets Jobs](../../../asset-management-jobs)
 - [Equity Research Jobs](../../../equity-research-jobs)
+- [Wealth Management Jobs](../../../wealth-management-jobs)
 - [California Finance Jobs](../../../california-finance-jobs)
 - [Texas Finance Jobs](../../../texas-finance-jobs)
 - [Private Equity Jobs and Internships](../../../private-equity-jobs)
-- [Private Credit and Direct Lending Jobs](../../../private-credit-jobs)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
