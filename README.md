@@ -27,12 +27,6 @@ Jump to: [First jobs, 0-2 years (60)](#first-jobs-0-2-years-60) · [Internships 
 
 **[Which sales and trading jobs need no experience?](https://www.bellavego.com/answers/sales-and-trading-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.answer)** As of December 31, 2026, BellAveGo lists 116 sales and trading roles we read as entry-level at 56 employers.
 
-**224 open postings from 90 employers on our board** (215 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Citigroup (12), IMC Trading (11), Goldman Sachs (8), Morgan Stanley (8), Akuna Capital (6), Barclays (6). 107 postings state pay and 5 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/sales-and-trading-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## More closing dates
 
 | Closes | Employer | Roles |
@@ -283,6 +277,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Vice President - CIB / Front Office Quantitative Analyst (New York Equity Derivatives) | New York, NY | 5+ yrs | [Opens Jan 2](https://www.bellavego.com/finance/experienced/sales-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d0f0175&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.locked-trial) |
 | Fixed Income Solutions Architect, Vice President - Global Markets - Markets & Investment Solutions | New York, NY | 5+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/experienced/sales-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d65793f&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.locked-trial) |
 | VP or Director, Repo Trader / US Fixed Income Financing | New York, NY | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/sales-trading?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=a5e2c89&utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.locked-trial) |
+
+## This list in numbers
+
+**224 open postings from 90 employers on our board** (215 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Citigroup (12), IMC Trading (11), Goldman Sachs (8), Morgan Stanley (8), Akuna Capital (6), Barclays (6). 107 postings state pay and 5 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/sales-and-trading-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
