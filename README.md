@@ -14,6 +14,8 @@ Sales, trading and markets roles at bank trading floors and broker-dealers, tagg
 - [Rates Salesperson](https://www.bellavego.com/jobs/citigroup-rates-salesperson-288e0cf?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-free) · Citigroup · New York, NY · 2+ yrs · $86K-$195K a year · posted Dec 28
 - [Senior Associate, Structuring](https://www.bellavego.com/jobs/national-life-group-senior-associate-structuring-c8446a9?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-free) · National Life Group · Addison, TX +2 · 3+ yrs · $165K-$242K a year · posted Dec 24
 
+**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Class of 2028: [summer 2027 internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
+
 **Closing in the next 14 days (3 jobs)**
 
 - **Jan 3** · [Global Markets Summer Analyst 2028 Internship - New York](https://www.bellavego.com/jobs/bmo-capital-markets-global-markets-summer-analyst-2028-internship-new-york-21f21ce?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.top-closing) · BMO Capital Markets · New York, NY · Summer 2028 · $110K yearly rate
@@ -311,6 +313,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.sheet)).
+- [Finance interview questions](https://github.com/bellavego/finance-interview-questions): practice questions with worked answers, by topic.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=sales-and-trading-jobs&utm_content=sales-and-trading-jobs.answers).
 
